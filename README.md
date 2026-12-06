@@ -1,123 +1,42 @@
+&#x20;\<div align="center">
 
-<!-- ===================================================== -->
-<!--                 MUDASSIR MUNIR                         -->
-<!--              GITHUB PROFILE README                    -->
-<!-- ===================================================== -->
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=28\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&lines=Hi%2C+I)'m+Mudassir+Munir+%F0%9F%91%8B;Software+Engineer;Full-Stack+Developer;AI%2FML+Enthusiast;Building+Intelligent+Software." alt="Typing SVG" />
 
-<div align="center">
+\<h3>Software Engineer | Full-Stack Developer | AI/ML Enthusiast\</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Mudassir+Munir+%F0%9F%91%8B;Software+Engineer;Full-Stack+Developer;AI%2FML+Enthusiast;Turning+Ideas+Into+Reality." alt="Typing SVG" />
+\<p>Passionate about building intelligent applications and scalable software solutions. I work across full-stack development, mobile technologies, and artificial intelligence, turning ideas into practical digital products.\</p>
 
-<br/>
+\<a href="[https://www.linkedin.com/in/mudassir-munir-794785393/](https://www.linkedin.com/in/mudassir-munir-794785393/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
-<h3>Software Engineer | Full-Stack Developer | AI/ML Enthusiast</h3>
+\<br/>\<br/>
 
-<p>
-  Building intelligent applications, scalable systems and meaningful digital experiences.
-</p>
+\<img src="[https://komarev.com/ghpvc/?username=mudassirmunir-dev&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=mudassirmunir-dev\&style=for-the-badge\&color=0D1117\&label=PROFILE+VIEWS)" />
 
-<br/>
-
-<a href="https://github.com/mudassirmunir-dev">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://github.com/mudassirmunir-dev?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-Explore-238636?style=for-the-badge&logo=github" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=mudassirmunir-dev&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS" alt="Profile Views"/>
-
-</div>
+\</div>
 
 ---
 
-## 👨‍💻 About Me
+\<h2 align="center">⚡ Technologies & Tools\</h2>
 
-```yaml
-name: Mudassir Munir
-role: Software Engineer
-location: Pakistan 🇵🇰
+\<div align="center">
 
-interests:
-  - Full-Stack Development
-  - Artificial Intelligence & Machine Learning
-  - Mobile Application Development
-  - Software Architecture
-  - Building Real-World Products
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,express,php,flutter,dart,kotlin,androidstudio,mongodb,mysql,python,unity,git,github,vscode&theme=dark&perline=10](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,express,php,flutter,dart,kotlin,androidstudio,mongodb,mysql,python,unity,git,github,vscode\&theme=dark\&perline=10)" alt="Technologies and Tools"/>
 
-currently_exploring:
-  - AI-powered applications
-  - Computer Vision
-  - Advanced Web Technologies
-  - Intelligent Software Systems
+\<br/>\<br/>
 
-philosophy: "Build. Learn. Improve. Repeat."
-```
+\<img src="[https://img.shields.io/badge/YOLOv8-Computer%20Vision-111111?style=for-the-badge&logo=ultralytics&logoColor=white](https://img.shields.io/badge/YOLOv8-Computer%20Vision-111111?style=for-the-badge\&logo=ultralytics\&logoColor=white)" />
 
-I'm a Software Engineering student and developer passionate about designing and developing technology-driven solutions.
-
-I enjoy working across different areas of software engineering, from frontend interfaces and backend systems to AI-powered applications and mobile development.
-
-My goal is to turn ideas into practical, scalable and intelligent software products.
+\</div>
 
 ---
 
-## ⚡ Tech Stack & Technologies
+\<h2 align="center">🚀 Featured Projects\</h2>
 
-### 🌐 Frontend Development
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
-</div>
-
-### ⚙️ Backend Development
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php" />
-</div>
-
-### 📱 Mobile Development
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio" />
-</div>
-
-### 🗄️ Databases
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</div>
-
-### 🤖 AI & Machine Learning
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=python" />
-  <img src="https://img.shields.io/badge/YOLOv8-Computer%20Vision-111111?style=for-the-badge&logo=ultralytics&logoColor=white" />
-</div>
-
-### 🎮 Game Development
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=unity" />
-</div>
-
-### 🛠️ Tools & Platforms
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🩴 KhyberSole
+\<h3>🩴 KhyberSole\</h3>
 
 AI-powered Peshawari Chappal e-commerce platform.
 
@@ -127,10 +46,10 @@ AI-powered Peshawari Chappal e-commerce platform.
 - AI Foot Size Finder
 - AI Outfit Matcher
 
-</td>
-<td width="50%">
+\</td>
+\<td width="50%" valign="top">
 
-### 🤖 AI Foot Measurement
+\<h3>🤖 AI Foot Measurement\</h3>
 
 Computer vision-based foot segmentation system.
 
@@ -140,24 +59,21 @@ Computer vision-based foot segmentation system.
 - Computer Vision
 - Foot Measurement
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-### 📈 Advanced Trading Platform
+\<h3>📈 Advanced Trading Platform\</h3>
 
-An ambitious charting and financial analysis platform.
+An ambitious financial charting and analysis platform.
 
 - React
-- Real-time charting
-- Market data integration
+- Financial Charting
+- Market Data Integration
 - Forex & Cryptocurrency
 
-</td>
-<td width="50%">
+\</td>
+\<td width="50%" valign="top">
 
-### 🌍 Real-Time 3D World Map
+\<h3>🌍 Real-Time 3D World Map\</h3>
 
 An experimental real-time mapping application.
 
@@ -166,64 +82,48 @@ An experimental real-time mapping application.
 - GPS Integration
 - Real-Time Tracking
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 📊 GitHub Statistics
+\<h2 align="center">📊 GitHub Statistics\</h2>
 
-<div align="center">
+\<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mudassirmunir-dev&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mudassirmunir-dev&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=mudassirmunir-dev\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mudassirmunir-dev&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mudassirmunir-dev&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mudassirmunir-dev\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Most Used Languages"/>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=mudassirmunir-dev&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+\<img width="65%" src="[https://streak-stats.demolab.com?user=mudassirmunir-dev&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=mudassirmunir-dev\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Contribution Streak"/>
 
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mudassirmunir-dev&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
-
-</div>
+\</div>
 
 ---
 
-## 🎯 Current Goals
+\<h2 align="center">🎯 Currently Focused On\</h2>
 
-- Build production-ready software applications.
-- Develop intelligent AI-powered solutions.
-- Improve system design and software architecture.
-- Explore advanced machine learning and computer vision.
-- Contribute to meaningful open-source projects.
+\<div align="center">
+
+Building production-ready applications • Exploring AI & Computer Vision • Improving Software Architecture • Learning and Creating
+
+\</div>
 
 ---
 
-## 🤝 Connect With Me
+\<h2 align="center">🤝 Let's Connect\</h2>
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/mudassirmunir-dev">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://www.linkedin.com/in/mudassir-munir-794785393/](https://www.linkedin.com/in/mudassir-munir-794785393/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Mudassir%20Munir-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Mudassir%20Munir-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
-<!-- Add your verified LinkedIn and portfolio URLs here -->
+\<br/>\<br/>
 
-<br/><br/>
+\<h3>💡 Build. Learn. Innovate.\</h3>
 
-### 💡 "Great software is built through curiosity, consistency and creativity."
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:161B22,100:1F6FEB\&height=120\&section=footer)" width="100%" />
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=120&section=footer" width="100%"/>
-
-</div>
+\</div>
