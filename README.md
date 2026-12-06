@@ -4,13 +4,13 @@
 
 \<h3>Software Engineer | Full-Stack Developer | AI/ML Enthusiast\</h3>
 
-\<p>Passionate about building intelligent applications and scalable software solutions. I work across full-stack development, mobile technologies, and artificial intelligence, turning ideas into practical digital products.\</p>
+\<p> Passionate about building intelligent applications and scalable software solutions. I work across full-stack development, mobile technologies, and artificial intelligence, turning ideas into practical digital products. \</p>
 
 \<a href="[https://www.linkedin.com/in/mudassir-munir-794785393/](https://www.linkedin.com/in/mudassir-munir-794785393/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
 \<br/>\<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=mudassirmunir-dev&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=mudassirmunir-dev\&style=for-the-badge\&color=0D1117\&label=PROFILE+VIEWS)" />
+\<img src="[https://komarev.com/ghpvc/?username=mudassirmunir-dev&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=mudassirmunir-dev\&style=for-the-badge\&color=0D1117\&label=PROFILE+VIEWS)" alt="Profile Views"/>
 
 \</div>
 
@@ -20,11 +20,11 @@
 
 \<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,express,php,flutter,dart,kotlin,androidstudio,mongodb,mysql,python,unity,git,github,vscode&theme=dark&perline=10](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,express,php,flutter,dart,kotlin,androidstudio,mongodb,mysql,python,unity,git,github,vscode\&theme=dark\&perline=10)" alt="Technologies and Tools"/>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,express,php,flutter,dart,kotlin,androidstudio,mongodb,mysql,python,unity,git,github,vscode&theme=dark&perline=10](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,express,php,flutter,dart,kotlin,androidstudio,mongodb,mysql,python,unity,git,github,vscode\&theme=dark\&perline=10)" alt="Technology Stack"/>
 
 \<br/>\<br/>
 
-\<img src="[https://img.shields.io/badge/YOLOv8-Computer%20Vision-111111?style=for-the-badge&logo=ultralytics&logoColor=white](https://img.shields.io/badge/YOLOv8-Computer%20Vision-111111?style=for-the-badge\&logo=ultralytics\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/YOLOv8-Computer%20Vision-111111?style=for-the-badge&logo=ultralytics&logoColor=white](https://img.shields.io/badge/YOLOv8-Computer%20Vision-111111?style=for-the-badge\&logo=ultralytics\&logoColor=white)" alt="YOLOv8"/>
 
 \</div>
 
@@ -32,9 +32,7 @@
 
 \<h2 align="center">🚀 Featured Projects\</h2>
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" valign="top">
 
 \<h3>🩴 KhyberSole\</h3>
 
@@ -46,8 +44,7 @@ AI-powered Peshawari Chappal e-commerce platform.
 - AI Foot Size Finder
 - AI Outfit Matcher
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 \<h3>🤖 AI Foot Measurement\</h3>
 
@@ -98,32 +95,22 @@ An experimental real-time mapping application.
 
 \<br/>\<br/>
 
-\<img width="65%" src="[https://streak-stats.demolab.com?user=mudassirmunir-dev&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=mudassirmunir-dev\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Contribution Streak"/>
+\<img width="65%" src="[https://streak-stats.demolab.com?user=mudassirmunir-dev&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=mudassirmunir-dev\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Streak"/>
 
 \</div>
 
 ---
 
-\<h2 align="center">🎯 Currently Focused On\</h2>
-
 \<div align="center">
-
-Building production-ready applications • Exploring AI & Computer Vision • Improving Software Architecture • Learning and Creating
-
-\</div>
-
----
-
-\<h2 align="center">🤝 Let's Connect\</h2>
-
-\<div align="center">
-
-\<a href="[https://www.linkedin.com/in/mudassir-munir-794785393/](https://www.linkedin.com/in/mudassir-munir-794785393/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Mudassir%20Munir-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Mudassir%20Munir-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
-
-\<br/>\<br/>
 
 \<h3>💡 Build. Learn. Innovate.\</h3>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:161B22,100:1F6FEB\&height=120\&section=footer)" width="100%" />
+\<a href="[https://www.linkedin.com/in/mudassir-munir-794785393/](https://www.linkedin.com/in/mudassir-munir-794785393/)">
+\<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s%20Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:161B22,100:1F6FEB\&height=120\&section=footer)" width="100%" alt="Footer"/>
 
 \</div>
